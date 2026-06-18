@@ -1,4 +1,4 @@
-# CapShot – Mobile Application Capstone Project
+# Habit Tracker App – Mobile Application Capstone Project
 
 ## Project Title
 
